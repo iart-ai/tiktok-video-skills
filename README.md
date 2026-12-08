@@ -27,7 +27,7 @@ The skills run in Claude Code, Cursor, Codex, and 40+ agents. The full agent run
 | [short-form-video](./skills/short-form-video) | The hook → retention → loop grammar of vertical 9:16 video — hooks, pattern interrupts, pacing, and repeatable templates. |
 | [caption-animation](./skills/caption-animation) | Word-timed, karaoke-style captions from a transcript or voiceover — per-word pop, active-word highlight, safe-area placement. |
 | [countdown-video](./skills/countdown-video) | Frame-accurate, drift-free countdown timers with digit flip/roll motion and a configurable duration. |
-| [lower-thirds](./skills/lower-thirds) | Clean, branded name/role lower thirds with staged enter/exit animation — templated across a whole roster. |
+| [lower-thirds](./skills/lower-thirds) | **Deprecated**: use [lower-thirds-skills](https://github.com/iart-ai/lower-thirds-skills) for transparent WebM / ProRes 4444 lower thirds. Kept for existing installs. |
 
 ## When it activates
 
