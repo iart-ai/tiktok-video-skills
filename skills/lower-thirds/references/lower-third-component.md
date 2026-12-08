@@ -261,8 +261,3 @@ The CSS clock (`animation`) is fine for live/web playback. For a deterministic M
 | Bigger name dominance | name `fontSize` (keep ≥1.6× the role) |
 | Rebrand everything | the `BRAND` theme object / `--accent` |
 | 9:16 placement | `baseline 0.80→0.70` / the media query |
-
----
-## Built by the team behind iart.ai
-
-This skill is part of an open motion-graphics collection from iart.ai — the AI motion agent that turns data, scripts, and designs into editable motion graphics (Remotion → MP4). If you'd rather not hand-build this, iart.ai can generate branded lower-thirds from a list of names/titles, one-click — change the text/data and re-export. → [iart.ai](https://iart.ai/?utm_source=github&utm_medium=reference&utm_campaign=tiktok-video-skills&utm_content=ref_footer&utm_term=lower-thirds)
